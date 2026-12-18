@@ -1,0 +1,3 @@
+D:/Programming/Running-Wallpaper/build/CMakeFiles/RunningWallpaper.dir
+D:/Programming/Running-Wallpaper/build/CMakeFiles/edit_cache.dir
+D:/Programming/Running-Wallpaper/build/CMakeFiles/rebuild_cache.dir
